@@ -1,2 +1,5 @@
-# codeaibc-hibaaa-skin-care-website
-skin care website by Hiba Rashid
+# skin care website
+
+Built by **Hiba Rashid** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/hibaaa/skin-care-website/

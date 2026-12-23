@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crumb &amp; Chai Bakery — Baked as you scroll</title>
+<meta name="description" content="Crumb & Chai Bakery, Karachi: buttery croissants and chai, baked fresh daily. A cinematic scroll journey from butter to warm plate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#menu">Skip to menu</a>
+
+<!-- ============ 1. HERO ============ -->
+<header class="hero" id="hero">
+  <p class="hero-eyebrow">Karachi · Baked fresh daily</p>
+  <h1 class="hero-title">Crumb &amp; Chai</h1>
+  <p class="hero-tag">Baked as you scroll</p>
+  <a class="scroll-cue" href="#journey" aria-label="Scroll down to start the journey">
+    <span>Scroll</span><span class="cue-arrow" aria-hidden="true">↓</span>
+  </a>
+</header>
+
+<!-- ============ 2. THE JOURNEY (pinned scroll scene) ============ -->
+<section class="journey" id="journey" aria-label="How a croissant is made, step by step">
+  <div class="stage-track" id="stageTrack">
+    <div class="stage-pin" id="stagePin">
+      <div class="stage-bg" id="stageBg" aria-hidden="true"></div>
+      <div class="stage-oven-glow" id="ovenGlow" aria-hidden="true"></div>
+
+      <div class="stage-copy" id="stageCopy" aria-live="polite"></div>
+
+      <div class="stage-art" aria-hidden="true">
+        <!-- BUTTER -->
+        <svg class="art art-butter" id="artButter" viewBox="0 0 300 220">
+          <defs>
+            <linearGradient id="butterG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f7d774"/><stop offset="1" stop-color="#e3ab3a"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="150" cy="185" rx="95" ry="14" fill="rgba(90,55,25,.18)"/>
+          <rect x="60" y="70" width="180" height="105" rx="14" fill="url(#butterG)"/>
+          <rect x="60" y="70" width="180" height="26" rx="13" fill="#fbe493" opacity=".7"/>
+          <text x="150" y="135" text-anchor="middle" font-family="Fraunces,serif" font-size="20" fill="#8a5a1a">BUTTER</text>
+        </svg>
+        <!-- KNEAD: dough ball with stretchy arms -->
+        <svg class="art art-dough" id="artDough" viewBox="0 0 300 220">
+          <defs>
+            <radialGradient id="doughG" cx=".4" cy=".35" r=".9">
+              <stop offset="0" stop-color="#f4e3c1"/><stop offset="1" stop-color="#e3c68f"/>
+            </radialGradient>
+          </defs>
+          <ellipse cx="150" cy="190" rx="100" ry="12" fill="rgba(90,55,25,.15)"/>
+          <ellipse class="knead-arm knead-l" cx="85" cy="120" rx="46" ry="26" fill="url(#doughG)"/>
+          <ellipse class="knead-arm knead-r" cx="215" cy="120" rx="46" ry="26" fill="url(#doughG)"/>
+          <circle class="knead-ball" cx="150" cy="115" r="72" fill="url(#doughG)"/>
+          <path d="M110 90 q20 -14 44 0" stroke="#cfa96a" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M120 130 q18 12 40 4" stroke="#cfa96a" stroke-width="5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <!-- FOLD: layered laminated sheet -->
+        <svg class="art art-fold" id="artFold" viewBox="0 0 300 220">
+          <g class="fold-stack">
+            <rect x="40" y="150" width="220" height="18" rx="9" fill="#e3c68f"/>
+            <rect class="fold-layer" x="40" y="128" width="220" height="18" rx="9" fill="#f2dcae"/>
+            <rect class="fold-layer" x="40" y="106" width="220" height="18" rx="9" fill="#e3c68f"/>
+            <rect class="fold-layer" x="40" y="84" width="220" height="18" rx="9" fill="#f2dcae"/>
+            <rect class="fold-layer" x="40" y="62" width="220" height="18" rx="9" fill="#e3c68f"/>
+            <rect class="fold-butter" x="40" y="44" width="220" height="14" rx="7" fill="#f7d774"/>
+          </g>
+        </svg>
+        <!-- ROLL & SHAPE: croissant outline -->
+        <svg class="art art-shape" id="artShape" viewBox="0 0 300 220">
+          <g class="shape-roll">
+            <path d="M40 160 q60 -40 220 -10" stroke="#e3c68f" stroke-width="26" fill="none" stroke-linecap="round"/>
+            <path class="shape-curl" d="M150 150 q60 -70 105 -55 q-15 60 -105 55 z" fill="#f2dcae" stroke="#cfa96a" stroke-width="4"/>
+          </g>
+        </svg>
+        <!-- BAKE: full croissant -->
+        <svg class="art art-bake" id="artBake" viewBox="0 0 300 220">
+          <defs>
+            <linearGradient id="crustG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#d99a4e"/><stop offset="1" stop-color="#a4652a"/>
+            </linearGradient>
+          </defs>
+          <g class="bake-croissant">
+            <ellipse cx="150" cy="185" rx="105" ry="13" fill="rgba(60,35,15,.25)"/>
+            <path d="M45 165 q30 -85 105 -95 q75 10 105 95 q-50 25 -105 25 q-55 0 -105 -25 z" fill="url(#crustG)"/>
+            <path d="M60 158 q28 -66 90 -76 q62 10 90 76" stroke="#8a4f1e" stroke-width="4" fill="none" opacity=".55"/>
+            <path d="M95 145 q22 -40 55 -48 q33 8 55 48" stroke="#8a4f1e" stroke-width="3.5" fill="none" opacity=".45"/>
+            <ellipse cx="150" cy="70" rx="34" ry="9" fill="#f2dcae" opacity=".85"/>
+          </g>
+          <g class="steam steam-1"><path d="M120 40 q10 -18 0 -34" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".5"/></g>
+          <g class="steam steam-2"><path d="M160 36 q-10 -18 0 -34" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".5"/></g>
+          <g class="steam steam-3"><path d="M190 42 q10 -16 0 -30" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".4"/></g>
+        </svg>
+      </div>
+
+      <ol class="stage-dots" id="stageDots" aria-label="Journey stages"></ol>
+      <div class="stage-progress" aria-hidden="true"><div class="stage-progress-fill" id="stageBar"></div></div>
+    </div>
+  </div>
+  <noscript><p class="wrap center">Enable JavaScript to watch the croissant being made as you scroll.</p></noscript>
+</section>
+
+<!-- ============ 3. THE SERVE ============ -->
+<section class="serve reveal" id="serve">
+  <div class="wrap serve-grid">
+    <div class="serve-copy">
+      <h2>Warm. Flaky. Yours.</h2>
+      <p>Out of the oven and onto your plate with a doodh patti on the side. This is how every morning should begin.</p>
+      <a class="btn btn-primary" id="waOrderBtn" href="#" rel="noopener">Order on WhatsApp</a>
+    </div>
+    <div class="serve-art" aria-hidden="true">
+      <svg viewBox="0 0 320 240">
+        <ellipse cx="160" cy="215" rx="130" ry="12" fill="rgba(90,55,25,.15)"/>
+        <ellipse cx="160" cy="205" rx="120" ry="26" fill="#fffdf6" stroke="#e3dcc9" stroke-width="3"/>
+        <ellipse cx="160" cy="200" rx="88" ry="17" fill="#f5efe0"/>
+        <path d="M95 175 q20 -55 65 -62 q45 7 65 62 q-32 16 -65 16 q-33 0 -65 -16 z" fill="#c47a35"/>
+        <path d="M108 170 q18 -44 52 -50 q34 6 52 50" stroke="#8a4f1e" stroke-width="3" fill="none" opacity=".5"/>
+        <g class="chai-cup">
+          <path d="M225 150 h44 l-6 42 q-2 12 -16 12 q-14 0 -16 -12 z" fill="#fffdf6" stroke="#c9b58c" stroke-width="3"/>
+          <path d="M269 158 q22 6 0 26" stroke="#c9b58c" stroke-width="6" fill="none"/>
+          <ellipse cx="247" cy="150" rx="22" ry="6" fill="#7a4a22"/>
+          <g class="steam steam-1"><path d="M240 132 q8 -14 0 -26" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/></g>
+          <g class="steam steam-2"><path d="M256 128 q-8 -14 0 -26" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/></g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. MENU ============ -->
+<section class="section menu" id="menu">
+  <div class="wrap">
+    <div class="page-head"><div><h2>Six Fresh Bakes</h2><p class="muted">Baked in small batches through the day. Prices in PKR.</p></div>
+    <button class="btn" id="cartOpenBtn" aria-haspopup="dialog">Cart <span class="cart-count" id="cartCount" hidden>0</span></button></div>
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- ============ 5. CART / CHECKOUT ============ -->
+<div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+<aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Your cart" hidden>
+  <div class="cart-head"><h2>Your cart</h2><button class="icon-btn" id="cartCloseBtn" aria-label="Close cart">✕</button></div>
+  <div class="cart-lines" id="cartLines"></div>
+  <div class="cart-foot">
+    <div class="cart-total-line"><span>Subtotal</span><span id="cartSubtotal">PKR 0</span></div>
+    <div class="cart-total-line"><span>Delivery</span><span id="cartDelivery">PKR 0</span></div>
+    <div class="cart-total-line grand"><span>Total</span><span id="cartTotal">PKR 0</span></div>
+    <p class="muted" id="freeShipHint">Free delivery above PKR 1,500.</p>
+    <form id="checkoutForm" novalidate>
+      <div class="field"><label for="ckName">Full name</label><input id="ckName" autocomplete="name" required><span class="err"></span></div>
+      <div class="field"><label for="ckPhone">Phone</label><input id="ckPhone" inputmode="tel" placeholder="03xx-xxxxxxx" autocomplete="tel" required><span class="err"></span></div>
+      <div class="field"><label for="ckAddr">Delivery address</label><input id="ckAddr" autocomplete="street-address" required><span class="err"></span></div>
+      <div class="field"><label for="ckPay">Payment method (demo — no real charges)</label>
+        <select id="ckPay"><option>Cash on Delivery</option><option>JazzCash</option><option>EasyPaisa</option></select></div>
+      <button class="btn btn-primary" type="submit" style="width:100%">Place order</button>
+    </form>
+  </div>
+</aside>
+
+<!-- ============ 6. OUR STORY ============ -->
+<section class="section story reveal" id="story">
+  <div class="wrap">
+    <h2>Our story</h2>
+    <p class="story-p">Crumb &amp; Chai started in 2022 with one oven, a laminating rolling pin and a stubborn belief that Karachi deserves a proper croissant. We fold our dough by hand every morning, brew doodh patti the slow way, and never sell yesterday's bake. The numbers below are sample figures for this demo site.</p>
+    <div class="counters">
+      <div class="counter"><span class="num" data-count="1200">0</span><span class="lbl">croissants a month (demo)</span></div>
+      <div class="counter"><span class="num" data-count="27">0</span><span class="lbl">layers in every croissant (demo)</span></div>
+      <div class="counter"><span class="num" data-count="5">0</span><span class="lbl">am — when the oven turns on (demo)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. VISIT US / FOOTER ============ -->
+<footer class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <h2>Visit us</h2>
+      <address>
+        <strong>Crumb &amp; Chai Bakery</strong><br>
+        Shop 4, Sample Plaza, Bahadurabad,<br>
+        Karachi, Pakistan<br>
+        <a href="tel:+923000000000">+92 300 0000000</a>
+      </address>
+    </div>
+    <div>
+      <h3>Hours</h3>
+      <p>Every day · 7 AM – 11 PM<br>Fresh bakes at 8 AM, 1 PM and 6 PM.</p>
+    </div>
+    <div>
+      <h3>Order</h3>
+      <p>WhatsApp your order any time — we confirm within minutes during opening hours.</p>
+      <a class="btn" id="waFooterBtn" href="#" rel="noopener">WhatsApp us</a>
+    </div>
+  </div>
+  <p class="legal">© <span id="year"></span> Crumb &amp; Chai Bakery (demo site). Sample data only — no real orders are processed.</p>
+</footer>
+
+<div id="toastRoot" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/journey.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
